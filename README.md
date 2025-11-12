@@ -66,3 +66,23 @@ http://localhost:8000
 
 👉 Swagger API Docs
 http://localhost:8000/docs
+
+
+🔒 Authentication (Not Implemented Yet)
+
+Authentication and authorization mechanisms are not implemented in this version.
+There is no multi-factor authentication (MFA) either.
+
+In future versions, we plan to implement:
+
+JWT-based authentication for secure user sessions
+
+Multi-factor authentication (MFA) by generating and verifying One-Time Passwords (OTP) via email or SMS
+
+📘 Notes
+
+This project was developed as part of an assignment to demonstrate backend design, ORM usage, and containerized setup.
+
+Focus was given to database integration, migrations, and a clean modular structure.
+
+Authentication and OTP modules will be added later for production readiness.
